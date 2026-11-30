@@ -10,12 +10,12 @@ from runtime import Pipeline
 
 
 class GeneralAnimals(Pipeline):
-    def __init__(self, weights="yolo11s-seg.pt"):
+    def __init__(self, weights="yolo11s-seg.pt", *, classes=range(14, 24)):
         self.model = YOLO(str(weights))
         digest = sha(Path(self.model.ckpt_path))
         if digest != "1caa81c0195412efa411b632bcfb8c184939dddb6ae41f6a80c41b211ff257c3":
             raise ValueError("Unexpected YOLO11s segmentation checkpoint.")
-        self.settings = dict(imgsz=960, conf=0.25, classes=list(range(14, 24)), device="cpu")
+        self.settings = dict(imgsz=960, conf=0.25, classes=list(classes), device="cpu")
         self.policy_sha256 = hashlib.sha256((digest + repr(self.settings)).encode()).hexdigest()
         torch.set_num_threads(4)
 
@@ -36,8 +36,8 @@ class GeneralAnimals(Pipeline):
 
 class MultiScaleAnimals(GeneralAnimals):
     """Combine whole-frame predictions with four overlapping crops."""
-    def __init__(self, weights="yolo11s-seg.pt"):
-        super().__init__(weights)
+    def __init__(self, weights="yolo11s-seg.pt", *, classes=range(14, 24)):
+        super().__init__(weights, classes=classes)
         self.policy_sha256 = hashlib.sha256((self.policy_sha256 + ":tiles-v1").encode()).hexdigest()
 
     def process_frame(self, path, meta):
