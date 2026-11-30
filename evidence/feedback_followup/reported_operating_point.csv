@@ -1,0 +1,2 @@
+split,frames,imgsz,preprocessing,confidence,nms,precision_rounded,box_recall_rounded,box_f1_rounded,animal_frame_recall,empty_frame_removal,provenance
+val_select,1208,640,native_rectangular,0.045,0.30,0.6513,0.9155,0.7611,0.990152,0.285714,Phase 2 report Section 2.3 recorded refined result

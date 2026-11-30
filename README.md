@@ -26,6 +26,10 @@ The official notebook defaults to presentation mode. Optional training and evalu
 
 The four original acceptance criteria passed on the historical data. The guided mask policy reached mean IoU 0.662 on 40 historical images against a target of 0.70. The integrated full-pipeline CPU p95 was 1.879 s. See the Phase 2 report for operating points, metric definitions and cohort sizes. The detector export parity evidence applies to the documented component operating point.
 
+## Phase 2 feedback follow-up
+
+[Reproducible Colab notebook](https://colab.research.google.com/github/salehdev3/Capstone_5/blob/project/Run_Feedback_Followup.ipynb) · [Evidence and scope](evidence/feedback_followup/README.md)
+
 ## Presentation timing
 
 | Speaker | Slides | Phase 1 | Phase 2 | Suggested minutes |

@@ -1,0 +1,4 @@
+split,appearance_proxy,frames,false_positives,confidence,nms,imgsz
+historical_retained_test,colour,285,122,0.045,0.30,640
+historical_retained_test,grayscale,269,48,0.045,0.30,640
+historical_retained_test,all,554,170,0.045,0.30,640

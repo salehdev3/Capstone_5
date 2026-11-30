@@ -1,0 +1,23 @@
+{
+  "component": "MobileNetV3 crop mask proposal",
+  "split": "val_select",
+  "input_shape": [
+    41,
+    3,
+    96,
+    96
+  ],
+  "n": 41,
+  "onnx_sha256": "1bcb36503b5ca6b05473462ad4eec97a641380bf0f70f2d8a137ff056df05fef",
+  "checkpoint_sha256": "18ff2c7c2e9d68146a45a1796f96897c8139edab22d57c18717ed26cd81b8b54",
+  "rtol": 0.001,
+  "atol": 0.001,
+  "max_abs": 6.219744682312012e-05,
+  "raw_parity": true,
+  "scope": "Raw crop logits and thresholded pixels before guidance/SAM; real reviewed validation box crops",
+  "threshold": 0.6,
+  "differing_pixels": 0,
+  "pixels": 377856,
+  "exact_masks": 41,
+  "images": 40
+}
