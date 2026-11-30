@@ -1,0 +1,15 @@
+{
+  "source_archive": "Project5_Feedback_Results_Only.zip",
+  "archive_sha256": "d4726b3929dc89d91399d518040c1bb5496096b62f839670e62d8438262216c9",
+  "files_verified": 9,
+  "refined_validation_rows": 8,
+  "chosen_threshold": 0.045,
+  "false_positive_rows": 170,
+  "unique_false_positive_frames": 128,
+  "false_positive_visual_labels_in_uploaded_csv": 0,
+  "benchmark_rows": 100,
+  "benchmark_statistics_recomputed": true,
+  "detector_checkpoint_sha256": "ac38aaffe735bf7a6666866d2410f3601a93c6f9829ae6f68b7cd0117d1135e8",
+  "integrated_policy_sha256": "baa5132247cf80290eae6aed0ffc6faef28b2b2bd4bb02299b6ab50c7bf09991",
+  "scope": "Integrity, totals, settings, identifiers and reported metrics checked against frozen project references. Predictions were not rerun."
+}

@@ -1,0 +1,19 @@
+{
+  "split": "historical test",
+  "frames": 554,
+  "tp": 450,
+  "fp": 170,
+  "fn": 58,
+  "taxonomy": {
+    "duplicate_or_body_part": 13,
+    "background_candidate": 127,
+    "localization": 30
+  },
+  "reproduces_report": true,
+  "detector_sha256": "ac38aaffe735bf7a6666866d2410f3601a93c6f9829ae6f68b7cd0117d1135e8",
+  "confidence": 0.045,
+  "nms": 0.3,
+  "imgsz": 640,
+  "source": "Archived test predictions",
+  "scope": "Geometric provisional labels. Background candidates require image review for unannotated animals."
+}

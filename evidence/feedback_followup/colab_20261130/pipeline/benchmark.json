@@ -1,0 +1,27 @@
+{
+  "split": "val_select",
+  "images": 40,
+  "batch": 1,
+  "warmup": 10,
+  "calls": 100,
+  "p50_seconds": 1.172330625499967,
+  "p95_seconds": 2.110457850900104,
+  "p99_seconds": 2.3181035871199698,
+  "images_per_second": 0.7377396252026728,
+  "peak_rss_mib": 1263.1953125,
+  "memory_scope": "cumulative process peak RSS; Linux",
+  "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+  "os": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "threads": 1,
+  "torch_version": "2.14.1+cpu",
+  "scope": "Final CPU pipeline incl. disk decode, detector, NMS, classifier and guided SAM; excludes HTTP",
+  "model_or_policy_sha256": "baa5132247cf80290eae6aed0ffc6faef28b2b2bd4bb02299b6ab50c7bf09991",
+  "detector": {
+    "path": "/content/drive/MyDrive/CameraTrap_Phase2/releases/Segmentation_M4_Guided_Recovery_v2/detector.pt",
+    "sha256": "ac38aaffe735bf7a6666866d2410f3601a93c6f9829ae6f68b7cd0117d1135e8",
+    "size": 640,
+    "conf": 0.02,
+    "animal_min": 0.25
+  },
+  "sam_size": 224
+}

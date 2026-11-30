@@ -24,7 +24,7 @@ The official notebook defaults to presentation mode. Optional training and evalu
 
 `phase2_results/integrated_species_cv/20261120T224149142114Z`
 
-The four original acceptance criteria passed on the historical data. The guided mask policy reached mean IoU 0.662 on 40 historical images against a target of 0.70. The integrated full-pipeline CPU p95 was 1.879 s. See the Phase 2 report for operating points, metric definitions and cohort sizes. The detector export parity evidence applies to the documented component operating point.
+The four original acceptance criteria passed on the historical data. The guided mask policy reached mean IoU 0.662 on 40 historical images against a target of 0.70. The 100-call full-pipeline benchmark measured CPU p95 of 2.110 s on 40 selection-validation images. The earlier 20-call benchmark measured 1.879 s on five fixed validation images. See the Phase 2 report for operating points, metric definitions and cohort sizes. The detector export parity evidence applies to the documented component operating point.
 
 ## Phase 2 feedback follow-up
 

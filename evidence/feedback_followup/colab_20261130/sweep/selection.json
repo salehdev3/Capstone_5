@@ -1,0 +1,11 @@
+{
+  "source": "Reproduced validation sweep with frozen M4 weights",
+  "target": "Maximize empty removal at animal-frame recall >= 0.99",
+  "split": "val_select",
+  "imgsz": 640,
+  "rect": true,
+  "original_conf": 0.045,
+  "reproduced_conf": 0.045,
+  "detector_sha256": "ac38aaffe735bf7a6666866d2410f3601a93c6f9829ae6f68b7cd0117d1135e8",
+  "note": "Scores below the candidate threshold are filtered from the fixed NMS output."
+}

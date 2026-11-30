@@ -1,0 +1,20 @@
+{
+  "component": "ConvNeXt animal and species heads",
+  "split": "val_select",
+  "input_shape": [
+    40,
+    3,
+    224,
+    224
+  ],
+  "n": 40,
+  "onnx_sha256": "09e0bd6d86a402d0d794423ff3ed54e4935fe9e33fb524433fcfec746ba3fbe8",
+  "checkpoint_sha256": "3faf611371f5f6199b44308b7531095c04fc9f89fb6ce6727b71fd93d6c38d8e",
+  "rtol": 0.001,
+  "atol": 0.001,
+  "max_abs": 1.5497207641601562e-05,
+  "raw_parity": true,
+  "species_head_sha256": "0d300f59e00eaec764d9cab7a03d3980f41d0f03279a5068e85a809e21df19c6",
+  "animal_gate_matches": 40,
+  "species_argmax_matches": 40
+}

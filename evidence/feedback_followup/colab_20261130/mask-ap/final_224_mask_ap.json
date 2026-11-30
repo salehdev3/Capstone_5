@@ -1,0 +1,13 @@
+{
+  "mask_map50_95": 0.4307195893249091,
+  "mask_map50": 0.7260510213661628,
+  "images": 40,
+  "instances": 45,
+  "predicted_masks": 41,
+  "sam_crop_size": 224,
+  "policy_sha256": "baa5132247cf80290eae6aed0ffc6faef28b2b2bd4bb02299b6ab50c7bf09991",
+  "scope": "Accepted instance masks on development-informed historical test; ranking by M4 confidence",
+  "source": "Archived predictions with identical mask inputs",
+  "source_policy_sha256": "13a7e7b6b6ec052868736740680fca1cd249ae6071af2fcdf6580dbe039460c7",
+  "reference_sha256": "55833cb46bbc334c5ec3fbdc921357d7bb1b29b89cb6e10aab2d1d978477a1e7"
+}
