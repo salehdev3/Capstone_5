@@ -56,15 +56,11 @@ def cct_test_cases(root, limit=15):
     return batch
 
 
-def team_test_cases(root, image_id=None):
+def team_test_cases(root):
     rows = read(root / "phase1_source/data/cct20_team_v2/manifest.json")
     selected = [r for r in rows if r.get("split") == "test" and r.get("source") == "team_collected"]
     if not selected:
         raise ValueError("No team_collected test images found in the manifest.")
-    if image_id:
-        selected = [r for r in selected if r["id"] == image_id]
-        if not selected:
-            raise ValueError(f"No team test image found with ID {image_id}.")
     batch = [(root / "images" / (r["id"] + ".jpg"), r) for r in selected]
     missing = [str(path) for path, _ in batch if not path.is_file()]
     if missing:
